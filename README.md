@@ -27,7 +27,7 @@ Chaque dossier correspond à une étape clé du livre :
 1. Maîtriser le Widget Tree et la composition.
 2. Comprendre le cycle de vie des widgets (`Stateless` vs `Stateful`).
 3. Appliquer les bonnes pratiques d'architecture logicielle.
-4. Développer mon projet personnel d'application d'échange de livres.
+4. Développer mon projet personnel d'application.
 
 ---
 *Réalisé par **Ibrahima** - 2026*
