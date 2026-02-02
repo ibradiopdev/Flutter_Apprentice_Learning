@@ -1,0 +1,5 @@
+- [x] Add comment for import statement
+- [x] Add comment for main() function
+- [x] Add comments in MyApp class (StatelessWidget, build method, MaterialApp)
+- [x] Add comments in MyHomePage class (StatefulWidget, constructor)
+- [x] Add comments in _MyHomePageState class (state variable, _incrementCounter method, build method, Scaffold, AppBar, body, FloatingActionButton)
